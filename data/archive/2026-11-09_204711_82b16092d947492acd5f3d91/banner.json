@@ -77,7 +77,7 @@
     "extensions": {}
   },
   "timeZone": "Asia/Shanghai",
-  "lastObservedAt": "2026-12-13T22:23:52+08:00",
+  "lastObservedAt": "2026-12-14T14:23:36+08:00",
   "type": [
     "static"
   ],
@@ -847,6 +847,26 @@
         7
       ],
       "familyId": "2026-12-13_3f4544a6cbd4",
+      "source": {
+        "page": "https://www.bilibili.com/",
+        "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "captureMethod": "bilibili-header-api",
+        "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "discoveredResources": [],
+        "stylesheetUrls": [],
+        "scriptUrls": []
+      }
+    },
+    {
+      "capturedAt": "2026-12-14T14:23:36+08:00",
+      "lastObservedAt": "2026-12-14T14:23:36+08:00",
+      "date": "2026-12-14",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "slots": [
+        4
+      ],
+      "familyId": "2026-12-14_3f4544a6cbd4",
       "source": {
         "page": "https://www.bilibili.com/",
         "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
