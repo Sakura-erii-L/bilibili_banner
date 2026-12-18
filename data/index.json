@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-18T14:30:33+08:00",
+  "generatedAt": "2026-12-18T21:48:07+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -57,7 +57,8 @@
             }
           ],
           "observedSlots": [
-            4
+            4,
+            7
           ],
           "slotFill": "same-day-forward-backward"
         }
@@ -3430,7 +3431,7 @@
       ]
     },
     {
-      "id": "2021-07-27_time_ee4d79119277_9ac6e756f3f2",
+      "id": "2021-07-27_time_b41d28c67000_9ac6e756f3f2",
       "date": "2021-07-27",
       "season": "summer",
       "timeZone": "Asia/Shanghai",
