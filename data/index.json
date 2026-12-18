@@ -1,9 +1,68 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-18T02:22:54+08:00",
+  "generatedAt": "2026-12-18T14:30:33+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
+    {
+      "id": "2026-12-18_3f4544a6cbd4_6644054e2a3f",
+      "date": "2026-12-18",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "year": "2026",
+      "month": "12",
+      "yearMonth": "2026-12",
+      "dateStart": "2026-12-18",
+      "dateEnd": "2026-12-18",
+      "capturedAt": "2026-12-18T14:30:30+08:00",
+      "mode": "static",
+      "type": [
+        "static"
+      ],
+      "layerCount": 0,
+      "completeness": "complete",
+      "missing_assets": [],
+      "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
+      "manifest": "./data/archive/2026-12-18_143030_5a4befc9cd0cc53b7a0f0f1e/banner.json",
+      "interactionState": "nonInteractive",
+      "variantCount": 1,
+      "variants": [
+        {
+          "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
+          "canonicalContentHash": "6644054e2a3faf4befe0c82a",
+          "sourceFingerprint": "b57b5c361992ecdafb3ae94e",
+          "capturedAt": "2026-12-18T14:30:30+08:00",
+          "lastObservedAt": "2026-12-18T14:30:30+08:00",
+          "mode": "static",
+          "type": [
+            "static"
+          ],
+          "layerCount": 0,
+          "completeness": "complete",
+          "missing_assets": [],
+          "slots": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "manifest": "./data/archive/2026-12-18_143030_5a4befc9cd0cc53b7a0f0f1e/banner.json",
+          "interactionState": "nonInteractive",
+          "visualMergeSafe": true,
+          "mergedFrom": [
+            {
+              "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
+              "manifest": "./data/archive/2026-12-18_143030_5a4befc9cd0cc53b7a0f0f1e/banner.json",
+              "interactionState": "nonInteractive"
+            }
+          ],
+          "observedSlots": [
+            4
+          ],
+          "slotFill": "same-day-forward-backward"
+        }
+      ]
+    },
     {
       "id": "2026-11-19_3f4544a6cbd4_1286d7a0c6d1",
       "date": "2026-11-19",
