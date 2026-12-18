@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-18T21:48:07+08:00",
+  "generatedAt": "2026-12-19T04:29:24+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -13,8 +13,8 @@
       "month": "12",
       "yearMonth": "2026-12",
       "dateStart": "2026-12-18",
-      "dateEnd": "2026-12-18",
-      "capturedAt": "2026-12-18T14:30:30+08:00",
+      "dateEnd": "2026-12-19",
+      "capturedAt": "2026-12-19T04:29:21+08:00",
       "mode": "static",
       "type": [
         "static"
@@ -31,8 +31,8 @@
           "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
           "canonicalContentHash": "6644054e2a3faf4befe0c82a",
           "sourceFingerprint": "b57b5c361992ecdafb3ae94e",
-          "capturedAt": "2026-12-18T14:30:30+08:00",
-          "lastObservedAt": "2026-12-18T14:30:30+08:00",
+          "capturedAt": "2026-12-19T04:29:21+08:00",
+          "lastObservedAt": "2026-12-19T04:29:21+08:00",
           "mode": "static",
           "type": [
             "static"
@@ -41,6 +41,10 @@
           "completeness": "complete",
           "missing_assets": [],
           "slots": [
+            0,
+            1,
+            2,
+            3,
             4,
             5,
             6,
@@ -57,6 +61,7 @@
             }
           ],
           "observedSlots": [
+            1,
             4,
             7
           ],
@@ -3431,7 +3436,7 @@
       ]
     },
     {
-      "id": "2021-07-27_time_b41d28c67000_9ac6e756f3f2",
+      "id": "2021-07-27_time_ee4d79119277_9ac6e756f3f2",
       "date": "2021-07-27",
       "season": "summer",
       "timeZone": "Asia/Shanghai",
