@@ -1,0 +1,17 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "id": 843,
+    "style": 2,
+    "rid": 0,
+    "name": "FGO堂堂完结",
+    "litpic": "http://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+    "pic": "http://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "url": "https://b23.tv/H9SgD3O",
+    "is_split_layer": 0,
+    "split_layer": "{\"version\":\"1\",\"layers\":[]}",
+    "request_id": "1797701773"
+  }
+}

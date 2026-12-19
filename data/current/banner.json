@@ -1,7 +1,7 @@
 {
   "version": 11.0,
-  "capturedAt": "2026-12-18T14:30:30+08:00",
-  "date": "2026-12-18",
+  "capturedAt": "2026-12-20T01:36:13+08:00",
+  "date": "2026-12-20",
   "season": "winter",
   "source": {
     "page": "https://www.bilibili.com/",
@@ -28,9 +28,9 @@
   },
   "mode": "static",
   "static": {
-    "src": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
-    "requestedSrc": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
-    "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "src": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "requestedSrc": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
     "file": "static.png",
     "contentType": "image/png",
     "tag": "img",
@@ -57,27 +57,27 @@
   "auxiliaryAssets": [],
   "api": {
     "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
-    "id": 845,
-    "name": "点击进入年度报告",
-    "request_id": "1797575431",
+    "id": 843,
+    "name": "FGO堂堂完结",
+    "request_id": "1797701773",
     "isSplitLayer": false,
     "layerCount": 0,
     "assetCount": 0,
-    "pic": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
-    "litpic": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+    "pic": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "litpic": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
     "litpicAsset": {
-      "src": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
-      "requestedSrc": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
-      "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+      "src": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+      "requestedSrc": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+      "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
       "file": "litpic.png",
       "contentType": "image/png",
       "tag": "img"
     },
-    "splitVersion": null,
+    "splitVersion": "1",
     "extensions": {}
   },
   "timeZone": "Asia/Shanghai",
-  "lastObservedAt": "2026-12-19T21:11:48+08:00",
+  "lastObservedAt": "2026-12-20T01:36:13+08:00",
   "type": [
     "static"
   ],
@@ -111,8 +111,8 @@
     },
     "api": {
       "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
-      "id": 845,
-      "request_id": "1797575431",
+      "id": 843,
+      "request_id": "1797701773",
       "isSplitLayer": false,
       "layerCount": 0,
       "assetCount": 0,
@@ -124,68 +124,41 @@
     {
       "role": "primary",
       "type": "image",
-      "src": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+      "src": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
       "local_file": "static.png",
       "content_type": "image/png",
-      "sha256": "af53986d348cc51ab3a30173645fe422c57370426a4c03968007e4a616c64f8a"
+      "sha256": "bb38abace62425b683d09f66ae033dbfea69c2be6c5d252c1f979ccffb1c27ff"
     }
   ],
   "animationCss": "",
-  "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
+  "contentHash": "91a8c462febb790c83b7df41",
   "hashes": {
-    "resourceHash": "b421ee58303611417ca82916",
-    "structureHash": "cfb7a354059cff3e250db5ff",
+    "resourceHash": "3b33bf06d24542b0db99842e",
+    "structureHash": "eb8a31e105776617a4ba61fc",
     "interactionHash": "b2e542b0322f4bad46ea7f04",
-    "contentHash": "5a4befc9cd0cc53b7a0f0f1e",
-    "canonicalContentHash": "6644054e2a3faf4befe0c82a",
-    "sourceFingerprint": "b57b5c361992ecdafb3ae94e"
+    "contentHash": "91a8c462febb790c83b7df41",
+    "canonicalContentHash": "1904cc8819403cc26becfe6d",
+    "sourceFingerprint": "6ffb40936e0de95e92b3ac3f"
   },
-  "canonicalContentHash": "6644054e2a3faf4befe0c82a",
-  "sourceFingerprint": "b57b5c361992ecdafb3ae94e",
+  "canonicalContentHash": "1904cc8819403cc26becfe6d",
+  "sourceFingerprint": "6ffb40936e0de95e92b3ac3f",
   "interactionState": "nonInteractive",
   "layoutHash": "3f4544a6cbd458b81c5e471b",
-  "familyId": "2026-12-18_3f4544a6cbd4",
+  "familyId": "2026-12-20_3f4544a6cbd4",
   "slots": [
-    1,
-    3,
-    4,
-    7
+    0
   ],
   "observations": [
     {
-      "capturedAt": "2026-12-18T14:30:30+08:00",
-      "lastObservedAt": "2026-12-18T14:30:30+08:00",
-      "date": "2026-12-18",
+      "capturedAt": "2026-12-20T01:36:13+08:00",
+      "lastObservedAt": "2026-12-20T01:36:13+08:00",
+      "date": "2026-12-20",
       "season": "winter",
       "timeZone": "Asia/Shanghai",
       "slots": [
-        4,
-        7
+        0
       ],
-      "familyId": "2026-12-18_3f4544a6cbd4",
-      "source": {
-        "page": "https://www.bilibili.com/",
-        "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
-        "captureMethod": "bilibili-header-api",
-        "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
-        "discoveredResources": [],
-        "stylesheetUrls": [],
-        "scriptUrls": []
-      }
-    },
-    {
-      "capturedAt": "2026-12-19T04:29:21+08:00",
-      "lastObservedAt": "2026-12-19T04:29:21+08:00",
-      "date": "2026-12-19",
-      "season": "winter",
-      "timeZone": "Asia/Shanghai",
-      "slots": [
-        1,
-        3,
-        4,
-        7
-      ],
-      "familyId": "2026-12-19_3f4544a6cbd4",
+      "familyId": "2026-12-20_3f4544a6cbd4",
       "source": {
         "page": "https://www.bilibili.com/",
         "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",

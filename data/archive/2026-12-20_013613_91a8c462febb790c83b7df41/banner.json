@@ -1,0 +1,173 @@
+{
+  "version": 11.0,
+  "capturedAt": "2026-12-20T01:36:13+08:00",
+  "date": "2026-12-20",
+  "season": "winter",
+  "source": {
+    "page": "https://www.bilibili.com/",
+    "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "captureMethod": "bilibili-header-api",
+    "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "discoveredResources": [],
+    "stylesheetUrls": [],
+    "scriptUrls": []
+  },
+  "provenance": {
+    "primaryProvider": "bilibili-header-api",
+    "supportingProviders": [],
+    "confidence": "high",
+    "agreement": {},
+    "conflicts": []
+  },
+  "viewport": {
+    "width": 1650,
+    "height": 800
+  },
+  "banner": {
+    "referenceHeight": 155
+  },
+  "mode": "static",
+  "static": {
+    "src": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "requestedSrc": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "file": "static.png",
+    "contentType": "image/png",
+    "tag": "img",
+    "sourceKind": "header-api-pic",
+    "assetType": "image",
+    "naturalWidth": 0,
+    "naturalHeight": 0,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%"
+  },
+  "layers": [],
+  "interaction": {
+    "model": "none",
+    "positionAxis": "horizontal-normalized-from-entry",
+    "inputMode": "relative-from-pointer-enter",
+    "displacementFormula": "(clientX-enterX)/containerWidth",
+    "containerReferenceHeight": 155,
+    "returnDurationMs": 200,
+    "effects": []
+  },
+  "sourceFiles": {
+    "json": "source/api.json"
+  },
+  "auxiliaryAssets": [],
+  "api": {
+    "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "id": 843,
+    "name": "FGO堂堂完结",
+    "request_id": "1797701773",
+    "isSplitLayer": false,
+    "layerCount": 0,
+    "assetCount": 0,
+    "pic": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+    "litpic": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+    "litpicAsset": {
+      "src": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+      "requestedSrc": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+      "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/0caecadf1aaac0a89cda831922915dd959374614.png",
+      "file": "litpic.png",
+      "contentType": "image/png",
+      "tag": "img"
+    },
+    "splitVersion": "1",
+    "extensions": {}
+  },
+  "timeZone": "Asia/Shanghai",
+  "lastObservedAt": "2026-12-20T01:36:13+08:00",
+  "type": [
+    "static"
+  ],
+  "is_split_layer": false,
+  "fallback_image": null,
+  "preview_image": null,
+  "completeness": "complete",
+  "missing_assets": [],
+  "structureEvidence": {
+    "root": {
+      "source": "bilibili-header-api",
+      "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142"
+    },
+    "layerCount": 0,
+    "mediaCount": 0,
+    "visibleMediaCount": 0,
+    "media": [],
+    "resourceUrls": [],
+    "stylesheetUrls": [],
+    "scriptUrls": [],
+    "animationCss": "",
+    "signals": {
+      "isSplitLayer": false,
+      "hasVideo": false,
+      "hasCanvas": false,
+      "hasSvg": false,
+      "hasSvgAnimation": false,
+      "hasCssAnimation": false,
+      "hasInteraction": false,
+      "hasDynamicSource": false
+    },
+    "api": {
+      "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+      "id": 843,
+      "request_id": "1797701773",
+      "isSplitLayer": false,
+      "layerCount": 0,
+      "assetCount": 0,
+      "savedAssetCount": 0,
+      "effects": []
+    }
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "type": "image",
+      "src": "https://i0.hdslb.com/bfs/archive/66fd86f397a4f1283b2ff561933862f1dbef52aa.png",
+      "local_file": "static.png",
+      "content_type": "image/png",
+      "sha256": "bb38abace62425b683d09f66ae033dbfea69c2be6c5d252c1f979ccffb1c27ff"
+    }
+  ],
+  "animationCss": "",
+  "contentHash": "91a8c462febb790c83b7df41",
+  "hashes": {
+    "resourceHash": "3b33bf06d24542b0db99842e",
+    "structureHash": "eb8a31e105776617a4ba61fc",
+    "interactionHash": "b2e542b0322f4bad46ea7f04",
+    "contentHash": "91a8c462febb790c83b7df41",
+    "canonicalContentHash": "1904cc8819403cc26becfe6d",
+    "sourceFingerprint": "6ffb40936e0de95e92b3ac3f"
+  },
+  "canonicalContentHash": "1904cc8819403cc26becfe6d",
+  "sourceFingerprint": "6ffb40936e0de95e92b3ac3f",
+  "interactionState": "nonInteractive",
+  "layoutHash": "3f4544a6cbd458b81c5e471b",
+  "familyId": "2026-12-20_3f4544a6cbd4",
+  "slots": [
+    0
+  ],
+  "observations": [
+    {
+      "capturedAt": "2026-12-20T01:36:13+08:00",
+      "lastObservedAt": "2026-12-20T01:36:13+08:00",
+      "date": "2026-12-20",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "slots": [
+        0
+      ],
+      "familyId": "2026-12-20_3f4544a6cbd4",
+      "source": {
+        "page": "https://www.bilibili.com/",
+        "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "captureMethod": "bilibili-header-api",
+        "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "discoveredResources": [],
+        "stylesheetUrls": [],
+        "scriptUrls": []
+      }
+    }
+  ]
+}
