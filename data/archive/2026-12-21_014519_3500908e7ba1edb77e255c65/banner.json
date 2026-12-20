@@ -1,0 +1,173 @@
+{
+  "version": 11.0,
+  "capturedAt": "2026-12-21T01:45:19+08:00",
+  "date": "2026-12-21",
+  "season": "winter",
+  "source": {
+    "page": "https://www.bilibili.com/",
+    "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "captureMethod": "bilibili-header-api",
+    "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "discoveredResources": [],
+    "stylesheetUrls": [],
+    "scriptUrls": []
+  },
+  "provenance": {
+    "primaryProvider": "bilibili-header-api",
+    "supportingProviders": [],
+    "confidence": "high",
+    "agreement": {},
+    "conflicts": []
+  },
+  "viewport": {
+    "width": 1650,
+    "height": 800
+  },
+  "banner": {
+    "referenceHeight": 155
+  },
+  "mode": "static",
+  "static": {
+    "src": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "requestedSrc": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "file": "static.png",
+    "contentType": "image/png",
+    "tag": "img",
+    "sourceKind": "header-api-pic",
+    "assetType": "image",
+    "naturalWidth": 0,
+    "naturalHeight": 0,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%"
+  },
+  "layers": [],
+  "interaction": {
+    "model": "none",
+    "positionAxis": "horizontal-normalized-from-entry",
+    "inputMode": "relative-from-pointer-enter",
+    "displacementFormula": "(clientX-enterX)/containerWidth",
+    "containerReferenceHeight": 155,
+    "returnDurationMs": 200,
+    "effects": []
+  },
+  "sourceFiles": {
+    "json": "source/api.json"
+  },
+  "auxiliaryAssets": [],
+  "api": {
+    "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+    "id": 846,
+    "name": "点击进入年度报告",
+    "request_id": "1797788719",
+    "isSplitLayer": false,
+    "layerCount": 0,
+    "assetCount": 0,
+    "pic": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "litpic": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+    "litpicAsset": {
+      "src": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+      "requestedSrc": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+      "normalizedIdentity": "https://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+      "file": "litpic.png",
+      "contentType": "image/png",
+      "tag": "img"
+    },
+    "splitVersion": null,
+    "extensions": {}
+  },
+  "timeZone": "Asia/Shanghai",
+  "lastObservedAt": "2026-12-21T01:45:19+08:00",
+  "type": [
+    "static"
+  ],
+  "is_split_layer": false,
+  "fallback_image": null,
+  "preview_image": null,
+  "completeness": "complete",
+  "missing_assets": [],
+  "structureEvidence": {
+    "root": {
+      "source": "bilibili-header-api",
+      "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142"
+    },
+    "layerCount": 0,
+    "mediaCount": 0,
+    "visibleMediaCount": 0,
+    "media": [],
+    "resourceUrls": [],
+    "stylesheetUrls": [],
+    "scriptUrls": [],
+    "animationCss": "",
+    "signals": {
+      "isSplitLayer": false,
+      "hasVideo": false,
+      "hasCanvas": false,
+      "hasSvg": false,
+      "hasSvgAnimation": false,
+      "hasCssAnimation": false,
+      "hasInteraction": false,
+      "hasDynamicSource": false
+    },
+    "api": {
+      "endpoint": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+      "id": 846,
+      "request_id": "1797788719",
+      "isSplitLayer": false,
+      "layerCount": 0,
+      "assetCount": 0,
+      "savedAssetCount": 0,
+      "effects": []
+    }
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "type": "image",
+      "src": "https://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+      "local_file": "static.png",
+      "content_type": "image/png",
+      "sha256": "af53986d348cc51ab3a30173645fe422c57370426a4c03968007e4a616c64f8a"
+    }
+  ],
+  "animationCss": "",
+  "contentHash": "3500908e7ba1edb77e255c65",
+  "hashes": {
+    "resourceHash": "b421ee58303611417ca82916",
+    "structureHash": "994eb8b2996351dce980ee0d",
+    "interactionHash": "b2e542b0322f4bad46ea7f04",
+    "contentHash": "3500908e7ba1edb77e255c65",
+    "canonicalContentHash": "6644054e2a3faf4befe0c82a",
+    "sourceFingerprint": "4661126fa486b5bbbcea4da2"
+  },
+  "canonicalContentHash": "6644054e2a3faf4befe0c82a",
+  "sourceFingerprint": "4661126fa486b5bbbcea4da2",
+  "interactionState": "nonInteractive",
+  "layoutHash": "3f4544a6cbd458b81c5e471b",
+  "familyId": "2026-12-21_3f4544a6cbd4",
+  "slots": [
+    0
+  ],
+  "observations": [
+    {
+      "capturedAt": "2026-12-21T01:45:19+08:00",
+      "lastObservedAt": "2026-12-21T01:45:19+08:00",
+      "date": "2026-12-21",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "slots": [
+        0
+      ],
+      "familyId": "2026-12-21_3f4544a6cbd4",
+      "source": {
+        "page": "https://www.bilibili.com/",
+        "resolvedUrl": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "captureMethod": "bilibili-header-api",
+        "headerApi": "https://api.bilibili.com/x/web-show/page/header/v2?resource_id=142",
+        "discoveredResources": [],
+        "stylesheetUrls": [],
+        "scriptUrls": []
+      }
+    }
+  ]
+}

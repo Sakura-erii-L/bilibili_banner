@@ -1,9 +1,72 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-20T21:15:04+08:00",
+  "generatedAt": "2026-12-21T01:45:22+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
+    {
+      "id": "2026-12-21_3f4544a6cbd4_6644054e2a3f",
+      "date": "2026-12-21",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "year": "2026",
+      "month": "12",
+      "yearMonth": "2026-12",
+      "dateStart": "2026-12-21",
+      "dateEnd": "2026-12-21",
+      "capturedAt": "2026-12-21T01:45:19+08:00",
+      "mode": "static",
+      "type": [
+        "static"
+      ],
+      "layerCount": 0,
+      "completeness": "complete",
+      "missing_assets": [],
+      "contentHash": "3500908e7ba1edb77e255c65",
+      "manifest": "./data/archive/2026-12-21_014519_3500908e7ba1edb77e255c65/banner.json",
+      "interactionState": "nonInteractive",
+      "variantCount": 1,
+      "variants": [
+        {
+          "contentHash": "3500908e7ba1edb77e255c65",
+          "canonicalContentHash": "6644054e2a3faf4befe0c82a",
+          "sourceFingerprint": "4661126fa486b5bbbcea4da2",
+          "capturedAt": "2026-12-21T01:45:19+08:00",
+          "lastObservedAt": "2026-12-21T01:45:19+08:00",
+          "mode": "static",
+          "type": [
+            "static"
+          ],
+          "layerCount": 0,
+          "completeness": "complete",
+          "missing_assets": [],
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "manifest": "./data/archive/2026-12-21_014519_3500908e7ba1edb77e255c65/banner.json",
+          "interactionState": "nonInteractive",
+          "visualMergeSafe": true,
+          "mergedFrom": [
+            {
+              "contentHash": "3500908e7ba1edb77e255c65",
+              "manifest": "./data/archive/2026-12-21_014519_3500908e7ba1edb77e255c65/banner.json",
+              "interactionState": "nonInteractive"
+            }
+          ],
+          "observedSlots": [
+            0
+          ],
+          "slotFill": "same-day-forward-backward"
+        }
+      ]
+    },
     {
       "id": "2026-12-20_3f4544a6cbd4_1904cc881940",
       "date": "2026-12-20",
@@ -3503,7 +3566,7 @@
       ]
     },
     {
-      "id": "2021-07-27_time_b41d28c67000_9ac6e756f3f2",
+      "id": "2021-07-27_time_ee4d79119277_9ac6e756f3f2",
       "date": "2021-07-27",
       "season": "summer",
       "timeZone": "Asia/Shanghai",

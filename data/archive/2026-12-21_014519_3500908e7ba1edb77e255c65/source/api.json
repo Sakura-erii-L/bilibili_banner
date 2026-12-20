@@ -1,0 +1,17 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "id": 846,
+    "style": 2,
+    "rid": 0,
+    "name": "点击进入年度报告",
+    "litpic": "http://i0.hdslb.com/bfs/archive/8d7b46ff33ea47bed5e9fa6114254ae2fd2d0b80.png",
+    "pic": "http://i0.hdslb.com/bfs/archive/70dc8f3af4536c0d1ccf9f27bf736123c4c9d734.png",
+    "url": "https://www.bilibili.com/blackboard/era/tm2026.html?navhide=1&disable_resize_refresh=1&msource=webhead",
+    "is_split_layer": 0,
+    "split_layer": "{}",
+    "request_id": "1797788719"
+  }
+}
