@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-21T15:13:23+08:00",
+  "generatedAt": "2026-12-22T00:50:28+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -13,8 +13,8 @@
       "month": "12",
       "yearMonth": "2026-12",
       "dateStart": "2026-12-21",
-      "dateEnd": "2026-12-21",
-      "capturedAt": "2026-12-21T01:45:19+08:00",
+      "dateEnd": "2026-12-22",
+      "capturedAt": "2026-12-22T00:50:25+08:00",
       "mode": "static",
       "type": [
         "static"
@@ -31,8 +31,8 @@
           "contentHash": "3500908e7ba1edb77e255c65",
           "canonicalContentHash": "6644054e2a3faf4befe0c82a",
           "sourceFingerprint": "4661126fa486b5bbbcea4da2",
-          "capturedAt": "2026-12-21T01:45:19+08:00",
-          "lastObservedAt": "2026-12-21T01:45:19+08:00",
+          "capturedAt": "2026-12-22T00:50:25+08:00",
+          "lastObservedAt": "2026-12-22T00:50:25+08:00",
           "mode": "static",
           "type": [
             "static"
