@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-24T03:34:17+08:00",
+  "generatedAt": "2026-12-25T03:30:07+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -13,8 +13,8 @@
       "month": "12",
       "yearMonth": "2026-12",
       "dateStart": "2026-12-21",
-      "dateEnd": "2026-12-24",
-      "capturedAt": "2026-12-24T03:34:15+08:00",
+      "dateEnd": "2026-12-25",
+      "capturedAt": "2026-12-25T03:30:04+08:00",
       "mode": "static",
       "type": [
         "static"
@@ -31,8 +31,8 @@
           "contentHash": "3500908e7ba1edb77e255c65",
           "canonicalContentHash": "6644054e2a3faf4befe0c82a",
           "sourceFingerprint": "4661126fa486b5bbbcea4da2",
-          "capturedAt": "2026-12-24T03:34:15+08:00",
-          "lastObservedAt": "2026-12-24T03:34:15+08:00",
+          "capturedAt": "2026-12-25T03:30:04+08:00",
+          "lastObservedAt": "2026-12-25T03:30:04+08:00",
           "mode": "static",
           "type": [
             "static"
@@ -3571,7 +3571,7 @@
       ]
     },
     {
-      "id": "2021-07-27_time_ee4d79119277_9ac6e756f3f2",
+      "id": "2021-07-27_time_b41d28c67000_9ac6e756f3f2",
       "date": "2021-07-27",
       "season": "summer",
       "timeZone": "Asia/Shanghai",
