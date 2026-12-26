@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-26T10:17:41+08:00",
+  "generatedAt": "2026-12-26T18:56:12+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -62,7 +62,8 @@
           ],
           "observedSlots": [
             1,
-            3
+            3,
+            6
           ],
           "slotFill": "same-day-forward-backward"
         }
