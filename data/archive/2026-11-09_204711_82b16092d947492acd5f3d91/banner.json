@@ -77,7 +77,7 @@
     "extensions": {}
   },
   "timeZone": "Asia/Shanghai",
-  "lastObservedAt": "2026-12-30T08:32:59+08:00",
+  "lastObservedAt": "2026-12-30T15:51:52+08:00",
   "type": [
     "static"
   ],
@@ -1035,7 +1035,8 @@
       "timeZone": "Asia/Shanghai",
       "slots": [
         0,
-        2
+        2,
+        5
       ],
       "familyId": "2026-12-30_3f4544a6cbd4",
       "source": {
