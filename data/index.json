@@ -1,9 +1,72 @@
 {
   "version": 11.0,
-  "generatedAt": "2026-12-31T15:55:10+08:00",
+  "generatedAt": "2027-01-01T01:51:55+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
+    {
+      "id": "2027-01-01_3f4544a6cbd4_fc7483e04f18",
+      "date": "2027-01-01",
+      "season": "winter",
+      "timeZone": "Asia/Shanghai",
+      "year": "2027",
+      "month": "01",
+      "yearMonth": "2027-01",
+      "dateStart": "2027-01-01",
+      "dateEnd": "2027-01-01",
+      "capturedAt": "2027-01-01T01:51:50+08:00",
+      "mode": "static",
+      "type": [
+        "static"
+      ],
+      "layerCount": 0,
+      "completeness": "complete",
+      "missing_assets": [],
+      "contentHash": "cde91114769e694b472c165e",
+      "manifest": "./data/archive/2027-01-01_015150_cde91114769e694b472c165e/banner.json",
+      "interactionState": "nonInteractive",
+      "variantCount": 1,
+      "variants": [
+        {
+          "contentHash": "cde91114769e694b472c165e",
+          "canonicalContentHash": "fc7483e04f18c9f41c34fc1f",
+          "sourceFingerprint": "1ee077c7062285dc54910ebf",
+          "capturedAt": "2027-01-01T01:51:50+08:00",
+          "lastObservedAt": "2027-01-01T01:51:50+08:00",
+          "mode": "static",
+          "type": [
+            "static"
+          ],
+          "layerCount": 0,
+          "completeness": "complete",
+          "missing_assets": [],
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "manifest": "./data/archive/2027-01-01_015150_cde91114769e694b472c165e/banner.json",
+          "interactionState": "nonInteractive",
+          "visualMergeSafe": true,
+          "mergedFrom": [
+            {
+              "contentHash": "cde91114769e694b472c165e",
+              "manifest": "./data/archive/2027-01-01_015150_cde91114769e694b472c165e/banner.json",
+              "interactionState": "nonInteractive"
+            }
+          ],
+          "observedSlots": [
+            0
+          ],
+          "slotFill": "same-day-forward-backward"
+        }
+      ]
+    },
     {
       "id": "2026-12-31_3f4544a6cbd4_46529005ab6b",
       "date": "2026-12-31",
@@ -3770,7 +3833,7 @@
       ]
     },
     {
-      "id": "2021-07-27_time_ee4d79119277_9ac6e756f3f2",
+      "id": "2021-07-27_time_b41d28c67000_9ac6e756f3f2",
       "date": "2021-07-27",
       "season": "summer",
       "timeZone": "Asia/Shanghai",
@@ -14923,15 +14986,15 @@
       "layerCount": 0,
       "completeness": "partial",
       "missing_assets": [
-        "auxiliary_000: https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error _ssl.c:993: The handshake operation timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden"
+        "auxiliary_000: https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden"
       ],
-      "contentHash": "2a37e12b15988ed595b3ef43",
-      "manifest": "./data/archive/2019-01-30_233808_2a37e12b15988ed595b3ef43/banner.json",
+      "contentHash": "2c97bcafa5242a93ce97d318",
+      "manifest": "./data/archive/2019-01-30_233808_2c97bcafa5242a93ce97d318/banner.json",
       "interactionState": "nonInteractive",
       "variantCount": 1,
       "variants": [
         {
-          "contentHash": "2a37e12b15988ed595b3ef43",
+          "contentHash": "2c97bcafa5242a93ce97d318",
           "canonicalContentHash": "fdf7ca3f0525cf544168a1cd",
           "sourceFingerprint": "d31257bf29c3d5c0442fbdba",
           "capturedAt": "2019-01-30T23:38:08+08:00",
@@ -14943,7 +15006,7 @@
           "layerCount": 0,
           "completeness": "partial",
           "missing_assets": [
-            "auxiliary_000: https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error _ssl.c:993: The handshake operation timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error timed out>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden"
+            "auxiliary_000: https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden; https://web.archive.org/web/20190130153808id_/https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: <urlopen error [Errno 111] Connection refused>; https://i0.hdslb.com/bfs/archive/1fd2a41ee943588049f5375127471e31402bab2b.png: HTTP Error 403: Forbidden"
           ],
           "slots": [
             0,
@@ -14955,7 +15018,7 @@
             6,
             7
           ],
-          "manifest": "./data/archive/2019-01-30_233808_2a37e12b15988ed595b3ef43/banner.json",
+          "manifest": "./data/archive/2019-01-30_233808_2c97bcafa5242a93ce97d318/banner.json",
           "interactionState": "nonInteractive",
           "visualMergeSafe": true,
           "mergedFrom": [
