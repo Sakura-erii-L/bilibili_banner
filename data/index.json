@@ -1,6 +1,6 @@
 {
   "version": 11.0,
-  "generatedAt": "2027-01-01T16:09:47+08:00",
+  "generatedAt": "2027-01-02T02:09:44+08:00",
   "timeZone": "Asia/Shanghai",
   "timeSlotMinutes": 180,
   "records": [
@@ -13,8 +13,8 @@
       "month": "01",
       "yearMonth": "2027-01",
       "dateStart": "2027-01-01",
-      "dateEnd": "2027-01-01",
-      "capturedAt": "2027-01-01T01:51:50+08:00",
+      "dateEnd": "2027-01-02",
+      "capturedAt": "2027-01-02T02:09:41+08:00",
       "mode": "static",
       "type": [
         "static"
@@ -31,8 +31,8 @@
           "contentHash": "cde91114769e694b472c165e",
           "canonicalContentHash": "fc7483e04f18c9f41c34fc1f",
           "sourceFingerprint": "1ee077c7062285dc54910ebf",
-          "capturedAt": "2027-01-01T01:51:50+08:00",
-          "lastObservedAt": "2027-01-01T01:51:50+08:00",
+          "capturedAt": "2027-01-02T02:09:41+08:00",
+          "lastObservedAt": "2027-01-02T02:09:41+08:00",
           "mode": "static",
           "type": [
             "static"
